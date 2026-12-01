@@ -1,0 +1,20 @@
+<section class="private-view" hidden="" id="soporte">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow">TE ACOMPAÑAMOS</p>
+            <h2>Centro de soporte</h2>
+            <p>Registra y consulta tickets locales de demostración.</p>
+        </div>
+    </div>
+    <div class="card">
+        <form class="extra-form" id="supportForm"><label>Asunto<input maxlength="80" name="subject" required=""/></label><label>Categoría<select name="category" required="">
+                    <option>Transferencias</option>
+                    <option>Cuenta</option>
+                    <option>Tarjetas</option>
+                    <option>Otros</option>
+                </select></label><label>Descripción<textarea maxlength="1000" minlength="10" name="message" required=""></textarea></label>
+            <p class="form-error" role="alert"></p><button type="submit">Enviar solicitud</button>
+        </form>
+    </div>
+    <div class="aurora-extra-grid" id="ticketsList"></div>
+</section>

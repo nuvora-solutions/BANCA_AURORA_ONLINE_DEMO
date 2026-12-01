@@ -1,0 +1,67 @@
+<section class="view registration" hidden="" id="registro">
+    <div class="card">
+        <p class="eyebrow">TU HISTORIA COMIENZA AQUÍ</p>
+        <h1>Abre tu cuenta de prueba</h1>
+        <p class="muted">
+            Usa información ficticia. Recibirás Q 1,000.00 de demostración.
+        </p>
+        <form id="registerForm">
+            <div class="grid two">
+                <label>
+                    Nombres
+                    <input autocomplete="given-name" maxlength="60" minlength="2" name="firstName" required=""/>
+                </label>
+                <label>
+                    Apellidos
+                    <input autocomplete="family-name" maxlength="60" minlength="2" name="lastName" required=""/>
+                </label>
+                <label>
+                    DPI ficticio (13 dígitos)
+                    <input inputmode="numeric" maxlength="13" name="dpi" pattern="[0-9]{13}" required=""/>
+                </label>
+                <label>
+                    Teléfono (8 dígitos)
+                    <input inputmode="numeric" maxlength="8" name="phone" pattern="[0-9]{8}" required="" type="tel"/>
+                </label>
+                <label>
+                    Correo electrónico
+                    <input autocomplete="email" maxlength="100" name="email" required="" type="email"/>
+                </label>
+                <label>
+                    Usuario
+                    <input aria-describedby="userHint" autocomplete="username" maxlength="24" minlength="4" name="username" pattern="[A-Za-z0-9_]{4,24}" required=""/>
+                    <small id="userHint">
+                        4–24 letras sin tildes, números o guion bajo.
+                    </small>
+                </label>
+            </div>
+            <label>
+                Dirección ficticia
+                <input maxlength="160" minlength="8" name="address" required=""/>
+            </label>
+            <div class="grid two">
+                <label>
+                    Contraseña
+                    <input aria-describedby="passwordHint" autocomplete="new-password" id="registerPassword" maxlength="128" minlength="8" name="password" required="" type="password"/>
+                    <small id="passwordHint">
+                        Mínimo 8 caracteres, una letra y un número.
+                    </small>
+                </label>
+                <label>
+                    Confirmar contraseña
+                    <input autocomplete="new-password" maxlength="128" minlength="8" name="confirmation" required="" type="password"/>
+                </label>
+            </div>
+            <button aria-pressed="false" class="text-button" data-toggle="registerPassword" type="button">
+                Mostrar contraseña
+            </button>
+            <label class="checkbox">
+                <input name="terms" required="" type="checkbox"/>
+                Acepto que esta es una simulación académica y que sus datos
+                se guardan en este navegador.
+            </label>
+            <p class="form-error" role="alert"></p>
+            <button type="submit">Crear cuenta</button>
+        </form>
+    </div>
+</section>

@@ -1,0 +1,46 @@
+<section class="private-view" hidden="" id="movimientos">
+    <div class="card">
+        <h2>Movimientos y estado de cuenta</h2>
+        <form id="filterForm">
+            <div class="grid two">
+                <label>
+                    Cuenta
+                    <select class="account-select" id="historyAccount" name="account" required=""></select>
+                </label>
+                <label>
+                    Tipo de movimiento
+                    <select name="type">
+                        <option value="">Todos</option>
+                        <option value="Apertura">Apertura</option>
+                        <option value="Transferencia">Transferencia</option>
+                        <option value="Pago">Pago</option>
+                    </select>
+                </label>
+                <label>
+                    Desde
+                    <input name="from" required="" type="date"/>
+                </label>
+                <label>
+                    Hasta
+                    <input name="to" required="" type="date"/>
+                </label>
+            </div>
+            <label>
+                Buscar concepto o referencia
+                <input maxlength="100" name="search" placeholder="Escribe para filtrar" type="search"/>
+            </label>
+            <p class="form-error" role="alert"></p>
+            <div class="actions">
+                <button type="submit">Consultar</button>
+                <button class="secondary" id="statementButton" type="button">
+                    Estado de cuenta / PDF
+                </button>
+            </div>
+            <p class="hint">
+                El PDF incluye todos los movimientos de la cuenta y período,
+                independientemente del filtro de tipo o búsqueda.
+            </p>
+        </form>
+    </div>
+    <div class="table-wrap" id="historyTable"></div>
+</section>

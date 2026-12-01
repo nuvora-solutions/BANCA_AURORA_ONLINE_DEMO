@@ -1,0 +1,69 @@
+<section class="private-view" hidden="" id="administracion">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> CONTROL INTERNO</p>
+            <h2>Administración de solicitudes</h2>
+            <p>Revisa y aprueba solicitudes de clientes de la demostración. La aprobación solo
+                cambia el estado local; no emite productos reales ni concede fondos.</p>
+        </div><span class="page-emoji-badge">🛡️</span>
+    </div>
+    <div class="card" id="adminExtra">
+        <h3>Actividad global y soporte</h3>
+        <div class="extra-metrics" id="adminExtraSummary"></div>
+        <div id="adminTickets"></div>
+    </div>
+    <div class="admin-welcome-strip"><span class="admin-welcome-icon">✦</span>
+        <div><strong>Centro de control Aurora</strong>
+            <p>Gestiona solicitudes, productos y cuentas de clientes desde un solo lugar. Cada
+                cambio queda registrado en el historial de la demo.</p>
+        </div><span class="admin-demo-badge">MODO DEMO</span>
+    </div>
+    <div class="admin-summary-grid">
+        <article><span>📥</span><small>Pendientes</small><strong id="adminPendingCount">0</strong>
+        </article>
+        <article><span>✓</span><small>Aprobadas</small><strong id="adminApprovedCount">0</strong>
+        </article>
+        <article><span>↩</span><small>Rechazadas</small><strong id="adminRejectedCount">0</strong>
+        </article>
+    </div>
+    <div class="admin-account-kpis">
+        <article><span>👥</span>
+            <div><small>Clientes registrados</small><strong id="adminCustomerCount">0</strong></div>
+        </article>
+        <article><span>🏦</span>
+            <div><small>Cuentas de clientes</small><strong id="adminTotalAccounts">0</strong></div>
+        </article>
+        <article><span>Q</span>
+            <div><small>Saldo total simulado</small><strong id="adminTotalBalance">Q 0.00</strong>
+            </div>
+        </article>
+    </div>
+    <section class="application-status-panel admin-panel">
+        <div class="dashboard-section-head">
+            <div>
+                <p class="eyebrow">01 · BANDEJA DE ENTRADA</p>
+                <h2>Solicitudes de clientes</h2>
+                <p>Aprueba productos o explica claramente el motivo de una denegación.</p>
+            </div><button class="secondary" id="refreshApplications" type="button">↻
+                Actualizar</button>
+        </div>
+        <div class="application-list" id="adminApplicationList">
+            <div class="application-empty">No hay solicitudes por revisar.</div>
+        </div>
+    </section>
+    <section class="application-status-panel admin-panel admin-accounts-panel">
+        <div class="dashboard-section-head">
+            <div>
+                <p class="eyebrow">02 · CARTERA DE CLIENTES</p>
+                <h2>Cuentas y saldos</h2>
+                <p>Consulta cuentas, ajusta saldo, tipo o estado y elimina cuentas de prueba.</p>
+            </div><button class="secondary" id="refreshAdminAccounts" type="button">↻ Actualizar
+                cuentas</button>
+        </div>
+        <div class="admin-account-toolbar"><label for="adminAccountSearch">Buscar cliente o
+                cuenta</label><input id="adminAccountSearch" placeholder="Usuario, nombre o número de cuenta" type="search"/><span class="product-count" id="adminAccountCount">0 CUENTAS</span></div>
+        <div class="admin-accounts-list" id="adminAccountsList">
+            <div class="application-empty">Pulsa actualizar para consultar las cuentas.</div>
+        </div>
+    </section>
+</section>

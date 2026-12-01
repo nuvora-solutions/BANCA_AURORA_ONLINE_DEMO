@@ -1,0 +1,21 @@
+<section class="private-view" hidden="" id="perfil">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow">TU INFORMACIÓN</p>
+            <h2>Mi perfil</h2>
+            <p>Actualiza los datos ficticios de tu usuario.</p>
+        </div>
+    </div>
+    <div class="card">
+        <form class="extra-form" id="profileForm"><label>Nombres<input maxlength="60" name="firstName" required=""/></label><label>Apellidos<input maxlength="60" name="lastName" required=""/></label><label>Correo<input maxlength="100" name="email" required="" type="email"/></label><label>Teléfono<input inputmode="numeric" name="phone" pattern="[0-9]{8}" required=""/></label><label>Dirección<input maxlength="160" minlength="8" name="address" required=""/></label>
+            <p class="form-error" role="alert"></p><button type="submit">Guardar cambios</button>
+        </form>
+    </div>
+    <div class="card">
+        <h3>Cambiar contraseña de demostración</h3>
+        <form class="extra-form" id="passwordForm"><label>Contraseña actual<input name="oldPassword" required="" type="password"/></label><label>Nueva contraseña<input minlength="8" name="newPassword" required="" type="password"/></label><label>Confirmar contraseña<input name="confirmPassword" required="" type="password"/></label>
+            <p class="form-error" role="alert"></p><button type="submit">Actualizar
+                contraseña</button>
+        </form>
+    </div>
+</section>

@@ -1,0 +1,69 @@
+<section class="private-view" hidden="" id="tarjetas">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> TU CARTERA DIGITAL</p>
+            <h2>Mis tarjetas</h2>
+            <p>Una vista de tus tarjetas de demostración, con controles visuales para explorar la
+                experiencia.</p>
+        </div><a class="button" href="#solicitudes">＋ Solicitar tarjeta</a>
+    </div>
+    <div class="cards-showcase-grid">
+        <article class="payment-card payment-card-obsidian">
+            <div class="payment-card-top"><span class="payment-card-brand">AURORA<span>✦</span></span><span class="payment-card-type">DÉBITO · DEMO</span></div>
+            <div class="payment-card-chip"><i></i></div>
+            <div class="payment-card-number" data-card-number="debit">••••   ••••   ••••
+                  2048</div>
+            <div class="payment-card-bottom">
+                <div><small>TITULAR</small><strong id="debitHolder">CLIENTE AURORA</strong></div>
+                <span class="payment-card-network">◉◉</span>
+            </div><span class="payment-card-watermark">A</span>
+        </article>
+        <article class="payment-card payment-card-aurora">
+            <div class="payment-card-top"><span class="payment-card-brand">AURORA<span>✦</span></span><span class="payment-card-type">CRÉDITO · DEMO</span></div>
+            <div class="payment-card-chip"><i></i></div>
+            <div class="payment-card-number" data-card-number="credit">••••   ••••   ••••
+                  7316</div>
+            <div class="payment-card-bottom">
+                <div><small>TITULAR</small><strong id="creditHolder">CLIENTE AURORA</strong></div>
+                <span class="payment-card-network">◉◉</span>
+            </div><span class="payment-card-watermark">✦</span>
+        </article>
+    </div>
+    <section class="approved-products-panel" hidden="" id="approvedProductCardsPanel">
+        <div class="dashboard-section-head">
+            <div>
+                <p class="eyebrow">NUEVOS PRODUCTOS</p>
+                <h2>Tarjetas aprobadas para ti</h2>
+                <p>Los productos autorizados por administración aparecerán aquí.</p>
+            </div><span class="product-count">AURORA WALLET</span>
+        </div>
+        <div class="cards-showcase-grid" id="approvedProductCards"></div>
+    </section>
+    <div class="card-control-row">
+        <article class="detail-panel">
+            <div class="detail-panel-icon">▣</div>
+            <div class="detail-panel-copy"><span class="detail-overline">TARJETA DE DÉBITO</span>
+                <h3>Aurora Esencial</h3>
+                <p>Vinculada a tu cuenta de prueba. Número enmascarado para la demostración.</p>
+                <span class="status-pill status-active"><i></i> Activa · Simulada</span>
+            </div><button class="secondary reveal-card" data-reveal="debit" type="button">Mostrar
+                número demo</button>
+        </article>
+        <article class="detail-panel">
+            <div class="detail-panel-icon detail-purple">✦</div>
+            <div class="detail-panel-copy"><span class="detail-overline">TARJETA DE CRÉDITO</span>
+                <h3>Aurora Plus</h3>
+                <p>Tarjeta ilustrativa para explorar el diseño y las funciones de una cartera
+                    digital.</p><span class="status-pill status-demo"><i></i> Vista de
+                    demostración</span>
+            </div><button class="secondary reveal-card" data-reveal="credit" type="button">Mostrar
+                número demo</button>
+        </article>
+    </div>
+    <div class="card">
+        <h3>Controles de tarjetas ficticias</h3>
+        <div class="aurora-extra-grid" id="cardSettings"></div>
+    </div>
+    <div class="disclaimer-note">🛡️ <span><strong>Protección de datos:</strong> los números
+            mostrados son ficticios y no corresponden a tarjetas reales.</span></div>
+</section>

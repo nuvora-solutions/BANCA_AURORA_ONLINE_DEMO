@@ -1,0 +1,50 @@
+<section class="private-view" hidden="" id="pagos">
+    <div class="card">
+        <h2>Pagar un servicio</h2>
+        <p class="muted">
+            Elige una categoría, completa la referencia y revisa el comprobante antes de confirmar.
+            Todos los pagos son simulados.
+        </p>
+        <div aria-label="Elegir servicio rápido" class="service-shortcuts">
+            <button data-service="Electricidad" type="button"><span>⚡</span><b>Electricidad</b><small>Factura de
+                    luz</small></button>
+            <button data-service="Agua potable" type="button"><span>💧</span><b>Agua</b><small>Servicio
+                    municipal</small></button>
+            <button data-service="Telefonía" type="button"><span>📱</span><b>Telefonía</b><small>Plan
+                    móvil</small></button>
+            <button data-service="Internet" type="button"><span>🌐</span><b>Internet</b><small>Hogar
+                    y datos</small></button>
+        </div>
+        <form id="paymentForm">
+            <label>
+                Cuenta de origen
+                <select class="account-select" name="source" required=""></select>
+            </label>
+            <label>
+                Servicio
+                <select name="service" required="">
+                    <option value="">Selecciona un servicio</option>
+                    <option>Electricidad</option>
+                    <option>Agua potable</option>
+                    <option>Telefonía</option>
+                    <option>Internet</option>
+                    <option>Colegiaturas</option>
+                </select>
+            </label>
+            <label>
+                Número de factura
+                <input maxlength="24" minlength="4" name="invoice" pattern="[A-Za-z0-9-]{4,24}" required=""/>
+                <small>
+                    4–24 letras, números o guiones.
+                    Usa una referencia distinta por factura.
+                </small>
+            </label>
+            <label>
+                Monto en quetzales
+                <input inputmode="decimal" maxlength="14" name="amount" placeholder="Ejemplo: 85.50" required=""/>
+            </label>
+            <p class="form-error" role="alert"></p>
+            <button type="submit">Revisar pago</button>
+        </form>
+    </div>
+</section>

@@ -1,0 +1,16 @@
+<section class="private-view" hidden="" id="metas">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow">PLANIFICACIÓN</p>
+            <h2>Metas de ahorro</h2>
+            <p>Objetivos de práctica independientes del saldo bancario.</p>
+        </div>
+    </div>
+    <div class="card">
+        <form class="extra-form" id="goalForm"><label>Nombre de la meta<input maxlength="60" name="name" required=""/></label><label>Objetivo (Q)<input max="999999" min="1" name="target" required="" step="0.01" type="number"/></label><label>Ahorrado
+                ficticio (Q)<input max="999999" min="0" name="saved" required="" step="0.01" type="number" value="0"/></label>
+            <p class="form-error" role="alert"></p><button>Crear meta</button>
+        </form>
+    </div>
+    <div class="aurora-extra-grid" id="goalsList"></div>
+</section>

@@ -1,0 +1,80 @@
+<section class="private-view" hidden="" id="reportes">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow">ANÁLISIS FINANCIERO</p>
+            <h2>¿En qué se movió mi dinero?</h2>
+            <p>Aquí puedes ver cuánto dinero entró, cuánto salió y en qué fechas. Todo corresponde a
+                operaciones de prueba.</p>
+        </div>
+    </div>
+    <div class="card report-guide">
+        <h3>Primero, elige qué quieres consultar</h3>
+        <p>Selecciona un período rápido o usa las fechas personalizadas. Los resultados cambian al
+            instante.</p>
+        <div aria-label="Período del reporte" class="report-presets" role="group"><button class="secondary small" data-report-period="month" type="button">Este
+                mes</button><button class="secondary small" data-report-period="previous" type="button">Mes pasado</button><button class="secondary small" data-report-period="90" type="button">Últimos 90 días</button><button class="secondary small" data-report-period="all" type="button">Todo el
+                historial</button></div>
+    </div>
+    <div class="card">
+        <h3>Personaliza tu búsqueda</h3>
+        <p class="muted">Puedes combinar fechas, cuentas y tipo de operación.</p>
+        <div class="report-filters"><label>Desde<input id="reportFrom" type="date"/></label><label>Hasta<input id="reportTo" type="date"/></label><label>Cuenta<select id="reportAccount">
+                    <option value="">Todas mis cuentas</option>
+                </select></label><label>Tipo<select id="reportType">
+                    <option value="all">Todos</option>
+                    <option value="income">Solo entradas</option>
+                    <option value="expense">Solo salidas</option>
+                </select></label><label>Movimientos iniciales<select id="reportOpening">
+                    <option value="exclude">No contar saldos de apertura</option>
+                    <option value="include">Incluir saldos de apertura</option>
+                </select></label></div>
+        <p class="report-filter-error" hidden="" id="reportFilterError" role="alert"></p><button class="secondary small" id="reportClear" type="button">Limpiar filtros</button>
+    </div>
+    <article class="card">
+        <h3>Tu dinero en números</h3>
+        <div class="extra-metrics report-metrics" id="reportSummary"></div>
+        <p aria-live="polite" class="muted" id="reportCount"></p>
+        <div class="aurora-donut-panel" id="reportDonut"></div>
+        <div aria-live="polite" class="report-insight" id="reportInsight" role="status"></div>
+        <details class="report-help">
+            <summary>¿Qué significan estas cantidades?</summary>
+            <p><strong>Dinero que entró:</strong> movimientos positivos. <strong>Dinero que
+                    salió:</strong> movimientos negativos. <strong>Resultado:</strong> la diferencia
+                entre ambos. Incluye saldos iniciales y transferencias entre tus propias cuentas;
+                por eso no equivale necesariamente a tus ganancias o gastos reales.</p>
+        </details>
+    </article>
+    <article class="card">
+        <div class="aurora-chart-heading">
+            <div>
+                <p class="eyebrow">EVOLUCIÓN MENSUAL</p>
+                <h3>Compara tus meses</h3>
+                <p class="muted">Descubre de un vistazo cuánto dinero entró y salió cada mes.</p>
+            </div><span aria-hidden="true" class="aurora-chart-symbol">▥</span>
+        </div>
+        <div class="report-legend"><span><i class="report-dot income"></i> Entradas</span><span><i class="report-dot expense"></i> Salidas</span></div>
+        <div aria-label="Comparación mensual de entradas y salidas" class="report-chart" id="reportChart"></div>
+        <p class="muted">Consejo: selecciona «Todo el historial» para comparar varios meses.</p>
+    </article>
+    <article class="card">
+        <h3>¿Qué operaciones forman estos totales?</h3>
+        <p class="muted">Se muestran hasta los 100 movimientos más recientes del filtro. El CSV
+            incluye todos los resultados filtrados.</p>
+        <div class="table-wrap report-table">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Fecha</th>
+                        <th>Cuenta</th>
+                        <th>Tipo</th>
+                        <th>Descripción</th>
+                        <th>Entró</th>
+                        <th>Salió</th>
+                    </tr>
+                </thead>
+                <tbody id="reportDetails"></tbody>
+            </table>
+        </div>
+    </article>
+    <div class="card report-actions"><button class="secondary" id="exportReport" type="button">Descargar movimientos (Excel/CSV)</button><button id="printReport" type="button">Guardar como PDF / Imprimir</button></div>
+</section>

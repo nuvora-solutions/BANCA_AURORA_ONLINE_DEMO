@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+    <head>
+        <meta charset="utf-8" />
+        <meta content="width=device-width, initial-scale=1" name="viewport" />
+        <meta content="#0b1830" name="theme-color" />
+        <meta content="Banco Aurora: experiencia de banca digital académica con cuentas, tarjetas, pagos, colegiaturas y solicitudes simuladas."
+              name="description" />
+        <title>Banco Aurora | Banca en línea</title>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+        <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+        <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap"
+              rel="stylesheet" />
+        <link href="assets/css/styles.css" rel="stylesheet" />
+        <script defer="" src="assets/js/loader.js"></script>
+    </head>
+
+    <body>
+        <a class="skip" href="#main">Saltar al contenido</a>
+        <header class="header">
+            <a class="brand" href="#inicio">
+                <span class="logo">A</span>
+                Banco Aurora
+            </a>
+            <button aria-expanded="false" aria-label="Abrir menú" class="nav-toggle" id="navToggle"
+                    type="button"><span></span><span></span><span></span></button>
+            <nav aria-label="Navegación principal" id="mainNav">
+                <a class="nav-link" href="#inicio">Inicio</a>
+                <a class="nav-link" href="#experiencia">Experiencia</a>
+                <a class="nav-link" href="#servicios">Servicios ✦</a>
+                <a class="nav-link" data-public="" href="#login">Ingresar</a>
+                <button aria-pressed="false" class="theme-toggle" id="themeToggle" title="Cambiar apariencia"
+                        type="button">☾</button>
+                <a class="button small nav-cta" data-public="" href="#registro">Abrir cuenta <span
+                        aria-hidden="true">↗</span></a>
+                <a class="nav-link" data-private="" hidden="" href="#panel">Mi banca</a>
+                <button class="secondary small" data-private="" hidden="" id="logout">Cerrar sesión</button>
+            </nav>
+        </header>
+        <div class="demo">
+            DIEGO ESTUARDO ZABALA TOC · Proyecto Final · 0901 25 6713 · PROGRAMACION II
+        </div>
+        <div aria-live="polite" class="notice" id="notice" role="status">
+            Preparando la aplicación…
+        </div>
+        <main id="main" tabindex="-1">
+            <div data-page="inicio"></div>
+            <div data-page="login"></div>
+            <div data-page="registro"></div>
+            <div data-page="resumen"></div>
+            <div data-page="banking"></div>
+        </main>
+        <footer class="site-footer">
+            <div class="footer-top">
+                <div class="footer-about"><a class="brand footer-logo" href="#inicio"><span
+                            class="logo">A</span><span>Banco
+                            Aurora<small>Tu futuro, en movimiento.</small></span></a>
+                    <p>Una experiencia de banca digital para explorar, aprender y descubrir nuevas formas de
+                        gestionar tus
+                        finanzas.</p><span class="footer-demo-pill"><i></i> Entorno de
+                        demostración</span>
+                </div>
+                <div class="footer-column">
+                    <h3>Explora</h3><a href="#inicio">Inicio</a><a href="#experiencia">Experiencia</a><a
+                        href="#registro">Abrir cuenta</a>
+                </div>
+                <div class="footer-column">
+                    <h3>Tu espacio</h3><a href="#login">Iniciar sesión</a><a href="#panel">Mi banca</a><a
+                        href="#movimientos">Movimientos</a>
+                </div>
+                <div class="footer-column footer-note">
+                    <h3>Una nota importante</h3>
+                    <p>Banco Aurora es un proyecto académico. Usa únicamente datos ficticios; no es una
+                        entidad financiera
+                        real.</p><span class="footer-seal">✦ Diseñado para aprender</span>
+                </div>
+            </div>
+            <div class="footer-bottom"><span>© 2026 Banco Aurora · Proyecto académico</span><span><span
+                        class="footer-status-dot"></span> Datos guardados localmente en este
+                    navegador</span><a href="#inicio">Volver arriba ↑</a></div>
+        </footer>
+        <div aria-label="Herramientas rápidas" class="floating-tools"><button aria-label="Volver arriba" id="backToTop"
+                                                                              title="Volver arriba" type="button">↑</button><button aria-label="Abrir ayuda" id="floatingHelp"
+                                                                              title="Ayuda rápida" type="button">✦</button></div>
+        <dialog aria-labelledby="helpTitle" class="help-dialog" id="helpDialog">
+            <div class="help-dialog-top"><span class="help-orb">💡</span><button aria-label="Cerrar ayuda"
+                                                                                 class="help-close" id="closeHelp" type="button">×</button></div>
+            <p class="eyebrow">GUÍA RÁPIDA</p>
+            <h2 id="helpTitle">¡Bienvenido a Aurora!</h2>
+            <p class="muted">Puedes explorar toda la experiencia usando una cuenta de demostración.</p>
+            <div class="help-steps">
+                <div><span>01</span>
+                    <p><strong>Entra a tu banca</strong><small>Usa <b>admin</b> y la contraseña
+                            <b>2026</b>.</small></p>
+                </div>
+                <div><span>02</span>
+                    <p><strong>Prueba los servicios</strong><small>Explora pagos, transferencias y
+                            movimientos
+                            ficticios.</small></p>
+                </div>
+                <div><span>03</span>
+                    <p><strong>Aprende sin riesgo</strong><small>Los datos se guardan localmente en este
+                            navegador.</small>
+                    </p>
+                </div>
+            </div>
+            <div class="help-actions"><a class="button" href="#login" id="helpLoginLink">Entrar a la demo
+                    ↗</a><button class="secondary" id="closeHelpBottom" type="button">Seguir
+                    explorando</button></div>
+        </dialog>
+        <dialog aria-labelledby="confirmTitle" id="confirmDialog">
+            <h2 id="confirmTitle">Confirma la operación</h2>
+            <dl class="facts" id="confirmationData"></dl>
+            <form class="actions" method="dialog">
+                <button autofocus="" class="secondary" value="cancel">Cancelar</button>
+                <button value="accept">Confirmar</button>
+            </form>
+        </dialog>
+        <dialog aria-labelledby="receiptTitle" id="receiptDialog">
+            <p class="eyebrow">OPERACIÓN COMPLETADA</p>
+            <h2 id="receiptTitle">Comprobante</h2>
+            <dl class="facts" id="receiptData"></dl>
+            <div class="actions">
+                <button id="printReceipt">Imprimir / PDF</button>
+                <button class="secondary" id="closeReceipt">Cerrar</button>
+            </div>
+        </dialog>
+        <section aria-label="Documento para imprimir" id="printArea"></section>
+        <noscript>
+        Activa JavaScript para utilizar esta aplicación.
+        </noscript>
+    </body>
+
+</html>

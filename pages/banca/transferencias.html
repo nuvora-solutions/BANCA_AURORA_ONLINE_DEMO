@@ -1,0 +1,90 @@
+<section class="private-view" hidden="" id="transferencias">
+    <div class="card transfer-workspace">
+        <div class="transfer-heading">
+            <div>
+                <p class="eyebrow">OPERACIONES · BANCO AURORA</p>
+                <h2>Realizar transferencia</h2>
+            </div><span class="transfer-mark">↗</span>
+        </div>
+        <p class="muted">Revisa los datos antes de confirmar.</p>
+        <div class="transfer-balance"><small>SALDO DISPONIBLE DE ORIGEN</small><strong id="transferAvailable">Selecciona una cuenta</strong><span>Operaciones con quetzales
+                ficticios · GTQ</span></div>
+        <form id="transferForm">
+            <label>
+                Cuenta de origen
+                <select class="account-select" name="source" required=""></select>
+            </label>
+            <label>Banco destino
+                <select id="transferBank" name="bank" required="">
+                    <option value="Banco Aurora">Banco Aurora · Transferencia inmediata demo
+                    </option>
+                    <option value="Banco Nacional">Banco Nacional · Interbancaria demo</option>
+                    <option value="Banco Metropolitano">Banco Metropolitano · Interbancaria demo
+                    </option>
+                    <option value="Cooperativa Horizonte">Cooperativa Horizonte · Interbancaria demo
+                    </option>
+                </select>
+            </label>
+            <label>Destinatario guardado (opcional)
+                <select id="savedRecipient">
+                    <option value="">Elegir destinatario guardado…</option>
+                </select>
+            </label>
+            <div class="recipient-save-row">
+                <label>Nombre del destinatario<input id="recipientName" maxlength="60" name="recipientName" placeholder="Ej. Ana López"/></label>
+                <button class="secondary" id="saveRecipient" type="button">＋ Guardar
+                    destinatario</button>
+                <button class="secondary" id="manageRecipients" type="button">Administrar</button>
+            </div>
+            <small aria-live="polite" class="field-feedback" id="transferNameError"></small>
+            <div class="transfer-panel" hidden="" id="recipientPanel"><label>Buscar destinatarios<input id="recipientSearch" placeholder="Nombre, banco o cuenta" type="search"/></label>
+                <div id="recipientManager"></div>
+            </div>
+            <label>Cuenta / identificador de destino
+                <input id="transferDestination" inputmode="numeric" maxlength="10" name="destination" pattern="[0-9]{10}" placeholder="10 dígitos" required=""/>
+            </label>
+            <small aria-live="polite" class="field-feedback" id="transferDestinationError"></small>
+            <p class="hint" id="transferHint">
+                Destino de prueba: <strong>2002002001</strong> · Cliente Demo. Las cuentas de otros
+                bancos son solo simulaciones; no se envía dinero real.
+            </p>
+            <label>
+                Monto en quetzales
+                <input inputmode="decimal" maxlength="14" name="amount" placeholder="Ejemplo: 150.25" required=""/>
+            </label>
+            <small aria-live="polite" class="field-feedback" id="transferAmountError"></small>
+            <label>
+                Concepto (opcional)
+                <input maxlength="100" name="concept" placeholder="Ejemplo: Ahorro del mes"/>
+            </label>
+            <div class="transfer-summary">
+                <div><span>Monto a enviar</span><strong id="transferAmountPreview">Q 0.00</strong>
+                </div>
+                <div><span>Comisión de demostración</span><strong>Q 0.00</strong></div>
+                <div><span>Saldo estimado después</span><strong id="transferRemaining">—</strong>
+                </div>
+            </div>
+            <label>Fecha futura para programar un borrador (opcional)<input id="transferScheduleDate" name="scheduleDate" type="date"/><small>Se guarda como pendiente. No se
+                    ejecuta automáticamente.</small></label>
+            <div class="transfer-actions"><button type="submit">Revisar transferencia
+                    →</button><button class="secondary" id="scheduleTransfer" type="button">Guardar
+                    programación</button></div>
+            <p class="form-error" role="alert"></p>
+        </form>
+        <div class="transfer-panel">
+            <div class="transfer-panel-heading">
+                <h3>Transferencias programadas</h3>
+            </div>
+            <div id="transferDrafts"></div>
+        </div>
+        <div class="transfer-panel">
+            <div class="transfer-panel-heading">
+                <h3>Historial y operaciones frecuentes</h3><button class="secondary small" id="transferHistoryButton" type="button">Consultar historial</button>
+            </div>
+            <div id="transferHistory">
+                <p class="hint">Consulta tus últimas transferencias, repite una operación o imprime
+                    su boleta.</p>
+            </div>
+        </div>
+    </div>
+</section>

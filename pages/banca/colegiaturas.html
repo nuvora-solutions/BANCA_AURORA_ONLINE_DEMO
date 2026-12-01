@@ -1,0 +1,40 @@
+<section class="private-view" hidden="" id="colegiaturas">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> EDUCACIÓN Y FUTURO</p>
+            <h2>Pago de colegiaturas 🎓</h2>
+            <p>Registra un pago educativo ficticio con el mismo flujo de confirmación y comprobante
+                de la banca.</p>
+        </div><span class="page-emoji-badge">📚</span>
+    </div>
+    <div class="tuition-layout">
+        <div class="tuition-story"><span class="tuition-art-icon">🎓</span><span class="detail-overline">AURORA EDUCA</span>
+            <h3>Invertir en aprender siempre suma.</h3>
+            <p>Usa este formulario para practicar un pago de inscripción, mensualidad o cuota
+                educativa. No se contacta a ninguna institución.</p>
+            <div class="tuition-features"><span>✓ Comprobante simulado</span><span>✓ Historial de
+                    operación</span><span>✓ Montos en quetzales</span></div>
+            <div class="tuition-quote">“Cada meta comienza con un primer paso.” <span>—
+                    Aurora</span></div>
+        </div>
+        <div class="card form-card-premium">
+            <div class="form-card-heading"><span class="form-heading-icon">🧾</span>
+                <div>
+                    <h3>Registrar colegiatura</h3>
+                    <p>Completa los datos de tu pago de prueba.</p>
+                </div>
+            </div>
+            <form id="tuitionForm"><input name="service" type="hidden" value="Colegiaturas"/><label>Cuenta de origen<select class="account-select" name="source" required=""></select></label><label>Nombre del centro
+                    educativo<input maxlength="80" name="school" placeholder="Ej. Instituto Aurora" required=""/></label><label>Referencia de pago<input maxlength="24" minlength="4" name="invoice" pattern="[A-Za-z0-9-]{4,24}" placeholder="Ej. COLE-2026" required=""/><small>Usa una referencia ficticia de 4
+                        a 24 caracteres.</small></label><label>Tipo de cuota<select name="schoolFee" required="">
+                        <option value="">Selecciona una cuota</option>
+                        <option>Mensualidad</option>
+                        <option>Inscripción</option>
+                        <option>Materiales</option>
+                        <option>Actividad escolar</option>
+                    </select></label><label>Monto en quetzales<input inputmode="decimal" maxlength="14" name="amount" placeholder="Ej. 850.00" required=""/></label>
+                <p class="form-error" role="alert"></p><button class="button-block" type="submit">Revisar pago educativo ↗</button>
+            </form>
+        </div>
+    </div>
+</section>

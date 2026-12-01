@@ -1,0 +1,118 @@
+<section class="private-view" hidden="" id="solicitudes">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> TUS PRÓXIMOS PASOS</p>
+            <h2>Solicitudes</h2>
+            <p>Explora los formularios de solicitud de productos. Todo el proceso es ficticio y
+                local a esta demostración.</p>
+        </div><span class="page-emoji-badge">✧</span>
+    </div>
+    <div class="application-intro-banner"><span>✦</span>
+        <div><strong>Tu siguiente paso empieza aquí.</strong>
+            <p>Elige un producto, completa los datos de ejemplo y recibe un estado de solicitud de
+                demostración.</p>
+        </div>
+    </div>
+    <div class="application-grid">
+        <article class="application-card application-debit">
+            <div class="application-card-top"><span class="application-icon">💳</span><span class="application-tag">USO DIARIO</span></div>
+            <h3>Tarjeta de débito</h3>
+            <p>Una tarjeta ilustrativa asociada a una cuenta de prueba para explorar compras y
+                pagos.</p>
+            <ul>
+                <li>Diseño de tarjeta virtual</li>
+                <li>Estado de solicitud visible</li>
+                <li>Datos de ejemplo solamente</li>
+            </ul>
+            <form id="debitRequestForm"><label>Nombre que aparecerá<input maxlength="50" name="holder" placeholder="Nombre de demostración" required=""/></label><label>Estilo de tarjeta<select name="style" required="">
+                        <option value="">Elige un estilo</option>
+                        <option>Esencial · Azul noche</option>
+                        <option>Verde Aurora</option>
+                    </select></label>
+                <p class="form-error" role="alert"></p><button class="button-block" type="submit">Solicitar débito ↗</button>
+            </form>
+        </article>
+        <article class="application-card application-credit">
+            <div class="application-card-top"><span class="application-icon">✦</span><span class="application-tag">COMPRAS Y PLANIFICACIÓN</span></div>
+            <h3>Tarjeta de crédito</h3>
+            <p>Completa una solicitud simulada y visualiza un límite ilustrativo, sin evaluación
+                real.</p>
+            <ul>
+                <li>Sin consulta de crédito</li>
+                <li>Sin contrato ni aprobación real</li>
+                <li>Proceso de demostración</li>
+            </ul>
+            <form id="creditRequestForm"><label>Nombre de demostración<input maxlength="50" name="holder" placeholder="Nombre del titular" required=""/></label><label>Límite que deseas explorar<select name="limit" required="">
+                        <option value="">Selecciona un límite</option>
+                        <option value="3000">Q 3,000 · Inicial</option>
+                        <option value="7000">Q 7,000 · Plus</option>
+                        <option value="15000">Q 15,000 · Signature</option>
+                    </select></label>
+                <p class="form-error" role="alert"></p><button class="button-block" type="submit">Solicitar crédito demo ↗</button>
+            </form>
+        </article>
+        <article class="application-card application-loan">
+            <div class="application-card-top"><span class="application-icon">🏡</span><span class="application-tag">PROYECTOS PERSONALES</span></div>
+            <h3>Préstamo personal</h3>
+            <p>Registra una intención de préstamo ficticia para ver cómo se presenta una solicitud.
+            </p>
+            <ul>
+                <li>Importe y motivo de ejemplo</li>
+                <li>Estado pendiente simulado</li>
+                <li>No se desembolsan fondos</li>
+            </ul>
+            <form id="loanRequestForm"><label>Monto solicitado (Q)<input max="100000" min="1000" name="amount" placeholder="15000" required="" step="500" type="number"/></label><label>¿Para qué lo usarías?<select name="purpose" required="">
+                        <option value="">Selecciona un motivo</option>
+                        <option>Estudios</option>
+                        <option>Hogar</option>
+                        <option>Proyecto personal</option>
+                        <option>Consolidación de gastos</option>
+                    </select></label>
+                <p class="form-error" role="alert"></p><button class="button-block" type="submit">Enviar solicitud demo ↗</button>
+            </form>
+        </article>
+        <article class="application-card application-account">
+            <div class="application-card-top"><span class="application-icon">🏦</span><span class="application-tag">AMPLÍA TU BANCA</span></div>
+            <h3>Cuenta de ahorro o monetaria</h3>
+            <p>Solicita cuentas adicionales desde tu sesión. Cuando el administrador la apruebe,
+                aparecerá en “Mis cuentas” y podrás usarla en transferencias y pagos.</p>
+            <ul>
+                <li>Cuenta individual por solicitud</li>
+                <li>Revisión y respuesta del administrador</li>
+                <li>Se incorpora al historial de movimientos</li>
+            </ul>
+            <form id="accountRequestForm"><label>Tipo de cuenta<select name="accountType" required="">
+                        <option value="">Selecciona el tipo</option>
+                        <option value="Ahorro">Cuenta de ahorro</option>
+                        <option value="Monetaria">Cuenta monetaria</option>
+                        <option value="Nómina">Cuenta de nómina</option>
+                        <option value="Estudiantil">Cuenta estudiantil</option>
+                    </select></label><label>Monto de apertura solicitado (Q)<input max="50000" min="0" name="openingAmount" required="" step="0.01" type="number" value="0"/><small>Es un monto ficticio de demostración; la apertura queda
+                        sujeta a aprobación.</small></label><label>¿Para qué usarás la
+                    cuenta?<select name="purpose" required="">
+                        <option value="">Selecciona un uso</option>
+                        <option>Ahorro y metas</option>
+                        <option>Gastos cotidianos</option>
+                        <option>Recibir ingresos</option>
+                        <option>Estudios</option>
+                        <option>Separar mi presupuesto</option>
+                    </select></label>
+                <p class="form-error" role="alert"></p><button class="button-block" type="submit">Solicitar cuenta ↗</button>
+            </form>
+        </article>
+    </div>
+    <section class="application-status-panel">
+        <div class="dashboard-section-head">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot"></span> SEGUIMIENTO</p>
+                <h2>Estado de tus solicitudes</h2>
+                <p>Las solicitudes creadas en esta sesión aparecerán aquí.</p>
+            </div><span class="product-count" id="applicationCount">0 SOLICITUDES</span>
+        </div>
+        <div class="application-list" id="applicationList">
+            <div class="application-empty"><span>✧</span><strong>Todavía no hay solicitudes</strong>
+                <p>Completa uno de los formularios para ver aquí el resultado de demostración.</p>
+            </div>
+        </div>
+    </section>
+</section>

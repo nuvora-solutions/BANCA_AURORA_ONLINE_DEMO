@@ -1,0 +1,73 @@
+<section class="private-view" hidden="" id="prestamos">
+    <div class="page-intro">
+        <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> PLANEA CON CLARIDAD</p>
+            <h2>Préstamos y metas</h2>
+            <p>Simula una cuota mensual y envía una solicitud ficticia para probar el recorrido de
+                una banca digital.</p>
+        </div><span class="page-emoji-badge">🌱</span>
+    </div>
+    <div class="loan-hero">
+        <div class="loan-hero-copy"><span class="loan-label">AURORA FLEX · SIMULADOR</span>
+            <h3>Un plan a tu medida.<br/><span>Sin sorpresas.</span></h3>
+            <p>Prueba diferentes montos y plazos para entender cómo se distribuye una cuota
+                estimada.</p>
+            <div class="loan-hero-tags"><span>✓ Sin compromiso</span><span>✓ Cálculo
+                    orientativo</span></div>
+        </div>
+        <div aria-hidden="true" class="loan-hero-art">
+            <div class="loan-orb">Q<span>+</span></div><span class="loan-art-star">✦</span><span class="loan-art-ring"></span>
+        </div>
+    </div>
+    <section class="approved-products-panel" hidden="" id="approvedLoansPanel">
+        <div class="dashboard-section-head">
+            <div>
+                <p class="eyebrow">TU FINANCIAMIENTO</p>
+                <h2>Préstamos aprobados</h2>
+                <p>Consulta el monto autorizado y tu calendario de pagos.</p>
+            </div><span class="product-count">AURORA FLEX</span>
+        </div>
+        <div class="approved-loans-list" id="approvedLoansList"></div>
+    </section>
+    <div class="loan-content-grid">
+        <div class="card loan-calculator">
+            <div class="form-card-heading"><span class="form-heading-icon">🧮</span>
+                <div>
+                    <h3>Simulador de cuotas</h3>
+                    <p>Los cálculos son orientativos y no representan una oferta real.</p>
+                </div>
+            </div><label for="loanAmount">¿Cuánto deseas simular? <strong id="loanAmountLabel">Q
+                    15,000</strong></label><input class="loan-range" id="loanAmount" max="100000" min="1000" step="500" type="range" value="15000"/>
+            <div class="range-ends"><span>Q 1,000</span><span>Q 100,000</span></div><label for="loanTerm">Plazo estimado</label><select id="loanTerm">
+                <option value="6">6 meses</option>
+                <option selected="" value="12">12 meses</option>
+                <option value="18">18 meses</option>
+                <option value="24">24 meses</option>
+                <option value="36">36 meses</option>
+            </select><label for="loanRate">Tasa anual ilustrativa</label><select id="loanRate">
+                <option value="0.08">8% · ejemplo bajo</option>
+                <option selected="" value="0.12">12% · ejemplo</option>
+                <option value="0.18">18% · ejemplo alto</option>
+            </select>
+            <div class="loan-result"><span>CUOTA MENSUAL ESTIMADA</span><strong id="loanMonthly">Q
+                    1,332.00</strong>
+                <div class="loan-result-divider"></div>
+                <div><span>Monto simulado</span><b id="loanPrincipal">Q 15,000.00</b></div>
+                <div><span>Intereses estimados</span><b id="loanInterest">Q 984.00</b></div>
+            </div>
+            <p class="hint">La tasa es solo un ejemplo educativo. No es una cotización ni una
+                aprobación de crédito.</p><a class="button button-block" href="#solicitudes">Solicitar evaluación demo ↗</a>
+        </div>
+        <div class="loan-side-column">
+            <article class="loan-benefit"><span>🧭</span>
+                <h3>Primero, entiende tu plan.</h3>
+                <p>Una simulación puede ayudarte a comparar plazos y visualizar el coste estimado.
+                </p>
+            </article>
+            <article class="loan-benefit loan-benefit-dark"><span>🛡️</span>
+                <h3>Sin consulta crediticia.</h3>
+                <p>Esta demo no consulta burós, no valida ingresos y no concede dinero real.</p><a href="#solicitudes">Ver solicitudes ↗</a>
+            </article>
+        </div>
+    </div>
+</section>
