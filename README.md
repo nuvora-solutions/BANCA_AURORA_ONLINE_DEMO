@@ -1,73 +1,232 @@
 # BANCO AURORA
-### Sistema de Banca en Línea
+## Sistema de Banca en Línea
 
-Banco Aurora es una aplicación web desarrollada como proyecto final del curso de Programación II. Su propósito es simular el funcionamiento de una plataforma bancaria, integrando diferentes operaciones y servicios financieros en un entorno digital.
-
-El sistema permite gestionar usuarios, consultar cuentas, realizar transferencias simuladas, registrar pagos y administrar solicitudes de productos bancarios. También incorpora un módulo administrativo para supervisar las cuentas y gestionar las solicitudes realizadas por los clientes.
+**Aplicación web de gestión y administración bancaria desarrollada con HTML5, CSS3 y JavaScript.**
 
 ---
 
-## 1. Información general
+## 1. Descripción del proyecto
 
-| Campo | Descripción |
-|---|---|
-| Nombre del proyecto | Banco Aurora |
-| Tipo de proyecto | Aplicación web |
-| Área | Desarrollo web |
-| Curso | Programación II |
-| Desarrollador | Diego Estuardo Zabala Toc |
-| Año de desarrollo | 2026 |
+Banco Aurora es una aplicación web que simula el funcionamiento de una plataforma de servicios bancarios digitales. El sistema fue desarrollado como proyecto final del curso de Programación II, con el propósito de aplicar conocimientos de desarrollo web, programación JavaScript, administración de información y diseño de interfaces.
 
-## 2. Funcionalidades
+La aplicación integra diferentes herramientas que permiten al usuario interactuar con un entorno bancario, consultar información de sus cuentas, realizar operaciones simuladas, administrar productos financieros y dar seguimiento a solicitudes.
 
-El sistema cuenta con dos tipos de acceso: cliente y administrador. Cada uno dispone de diferentes herramientas según sus permisos.
+El sistema también incorpora un módulo administrativo desde el cual es posible supervisar las cuentas de los clientes, revisar solicitudes y gestionar las operaciones relacionadas con los productos bancarios.
 
-**Módulo de clientes**
-- Registro e inicio de sesión.
-- Consulta de cuentas y saldos.
-- Gestión de cuentas monetarias y de ahorro.
-- Transferencias entre cuentas.
-- Administración de destinatarios.
-- Pago de servicios básicos y colegiaturas.
-- Consulta del historial de movimientos.
-- Solicitud de tarjetas de débito y crédito.
-- Solicitud de préstamos.
+La interfaz fue diseñada para ofrecer una experiencia de navegación organizada, adaptable y funcional, manteniendo una separación entre las herramientas disponibles para clientes y administradores.
+
+## 2. Objetivos del proyecto
+
+### Objetivo general
+
+Desarrollar una aplicación web que represente el funcionamiento de un sistema de banca en línea, integrando herramientas de gestión de usuarios, administración de cuentas, operaciones financieras simuladas y control administrativo.
+
+### Objetivos específicos
+
+- Implementar una interfaz web organizada y adaptable a diferentes dispositivos.
+- Desarrollar un sistema de registro e inicio de sesión con validación de información.
+- Implementar mecanismos de almacenamiento local para conservar los datos de la aplicación.
+- Incorporar funcionalidades de consulta y administración de cuentas bancarias.
+- Desarrollar módulos para realizar transferencias y pagos simulados.
+- Implementar un sistema de solicitudes de productos financieros con procesos de aprobación y rechazo.
+- Integrar un panel administrativo para la supervisión de clientes y cuentas.
+
+## 3. Módulos y funcionalidades
+
+La aplicación se encuentra organizada en dos áreas principales: el entorno del cliente y el entorno administrativo.
+
+### 3.1. Página principal
+
+Es el punto de entrada de la aplicación. Presenta la identidad visual de Banco Aurora y permite conocer los servicios disponibles antes de ingresar al sistema.
+
+Incluye:
+- Presentación institucional.
+- Información general de los servicios.
+- Sección de experiencia bancaria.
+- Acceso al inicio de sesión.
+- Registro de nuevos clientes.
+- Navegación hacia las diferentes secciones públicas.
+
+### 3.2. Registro y autenticación
+
+Permite gestionar el acceso de los usuarios a la plataforma.
+
+Sus principales características son:
+- Registro de nuevos clientes.
+- Validación de los datos ingresados.
+- Inicio de sesión.
+- Verificación de credenciales.
+- Identificación del tipo de usuario.
+- Control de acceso a las secciones privadas.
+- Cierre de sesión.
+
+### 3.3. Panel principal del cliente
+
+Proporciona una vista general de la información bancaria del usuario.
+
+Desde este apartado es posible acceder a las diferentes herramientas del sistema, consultar información de las cuentas y visualizar los productos disponibles.
+
+### 3.4. Gestión de cuentas
+
+Permite consultar y administrar las cuentas bancarias registradas en el sistema.
+
+Incluye:
+- Cuentas monetarias.
+- Cuentas de ahorro.
+- Consulta de saldos.
+- Información de las cuentas.
 - Solicitud de cuentas adicionales.
 - Consulta del estado de las solicitudes.
-- Visualización de comprobantes de operaciones.
-- Gestión de metas de ahorro y perfil personal.
 
-**Módulo administrativo**
-- Consulta de clientes y cuentas registradas.
+### 3.5. Transferencias
+
+Este módulo permite realizar operaciones de transferencia dentro del entorno de demostración.
+
+Entre sus funcionalidades se encuentran:
+- Registro de destinatarios.
+- Administración de destinatarios.
+- Selección de cuentas de origen.
+- Ingreso de información de transferencia.
+- Validación de operaciones.
+- Registro de movimientos.
+- Gestión de transferencias pendientes o borradores.
+
+### 3.6. Pagos y colegiaturas
+
+Integra herramientas para representar el pago de diferentes servicios.
+
+**Pagos de servicios:**
+- Registro de información del servicio.
+- Ingreso de referencias de pago.
+- Selección de cuenta.
+- Validación de datos.
+- Registro de operaciones.
+
+**Pago de colegiaturas:**
+- Registro de la institución educativa.
+- Ingreso de referencias.
+- Selección de cuenta de origen.
+- Confirmación de la operación.
+
+### 3.7. Movimientos y comprobantes
+
+Permite consultar las operaciones registradas en las cuentas.
+
+Incluye:
+- Historial de movimientos.
+- Información de las transacciones.
+- Fechas y referencias de operaciones.
+- Consulta de movimientos registrados.
+- Comprobantes de operaciones.
+
+### 3.8. Tarjetas bancarias
+
+Este apartado permite consultar los productos relacionados con tarjetas y realizar solicitudes.
+
+Se contemplan:
+- Tarjetas de débito.
+- Tarjetas de crédito.
+- Consulta de productos autorizados.
+- Seguimiento de solicitudes.
+- Visualización de información de tarjetas disponibles.
+
+### 3.9. Solicitudes y préstamos
+
+El sistema incorpora un módulo para gestionar solicitudes de productos bancarios.
+
+Permite:
+- Solicitar préstamos personales.
+- Consultar opciones de financiamiento.
+- Realizar simulaciones de cuotas.
+- Solicitar tarjetas de débito.
+- Solicitar tarjetas de crédito.
+- Solicitar cuentas adicionales.
+- Consultar el estado de las solicitudes.
+- Visualizar respuestas y observaciones administrativas.
+
+Las solicitudes pueden ser revisadas desde el módulo de administración.
+
+### 3.10. Administración
+
+Este módulo está destinado al usuario administrador y permite supervisar diferentes elementos del sistema.
+
+Sus funcionalidades incluyen:
+- Consulta de clientes registrados.
+- Visualización de cuentas bancarias.
+- Búsqueda de clientes y cuentas.
 - Modificación de información de las cuentas.
-- Ajustes de saldos y montos de apertura.
-- Revisión de solicitudes bancarias.
-- Aprobación o rechazo de solicitudes.
+- Gestión de montos de apertura y saldos.
+- Revisión de solicitudes pendientes.
+- Aprobación de solicitudes.
+- Rechazo de solicitudes.
 - Registro de observaciones para los clientes.
-- Administración de productos solicitados.
+- Consulta de solicitudes aprobadas y rechazadas.
 
-## 3. Tecnologías utilizadas
+### 3.11. Reportes y herramientas adicionales
 
-Para el desarrollo de Banco Aurora se utilizaron las siguientes tecnologías:
+La aplicación también incorpora herramientas complementarias para ampliar la experiencia de uso.
 
-| Tecnología | Aplicación |
+Entre ellas:
+- Reportes de operaciones.
+- Resumen de actividad financiera.
+- Metas de ahorro.
+- Gestión del perfil.
+- Centro de soporte.
+- Notificaciones del sistema.
+
+## 4. Tecnologías y herramientas utilizadas
+
+Para el desarrollo de Banco Aurora se utilizaron tecnologías orientadas al desarrollo de aplicaciones web.
+
+| Tecnología | Implementación |
 |---|---|
-| HTML5 | Estructura de las páginas. |
-| CSS3 | Diseño y presentación de la interfaz. |
-| JavaScript | Lógica del sistema y funcionalidades. |
-| IndexedDB | Almacenamiento de usuarios, cuentas y movimientos. |
-| LocalStorage | Almacenamiento de información auxiliar y solicitudes. |
-| SessionStorage | Gestión de información de sesión. |
+| HTML5 | Estructuración de páginas y componentes. |
+| CSS3 | Diseño visual, estilos, animaciones y adaptación de pantalla. |
+| JavaScript | Lógica de programación, validaciones y operaciones del sistema. |
+| IndexedDB | Administración y almacenamiento de información estructurada. |
+| LocalStorage | Persistencia de información auxiliar. |
+| SessionStorage | Administración de información temporal de sesión. |
 | Google Fonts | Integración de tipografías. |
+| Visual Studio Code | Entorno de desarrollo. |
+| Git y GitHub | Control de versiones y alojamiento del código fuente. |
+| GitHub Pages | Publicación de la aplicación web. |
 
-## 4. Estructura del proyecto
+## 5. Arquitectura y almacenamiento de información
 
-El proyecto está organizado en diferentes directorios para facilitar el mantenimiento y la identificación de sus componentes.
+Banco Aurora utiliza una arquitectura de aplicación web del lado del cliente. La lógica principal se ejecuta mediante JavaScript y la información se conserva utilizando mecanismos de almacenamiento proporcionados por el navegador.
+
+### IndexedDB
+
+Se utiliza como mecanismo principal para almacenar información estructurada.
+
+La base de datos se identifica como `BancoAuroraAcademico` y utiliza los siguientes almacenes:
+
+- `users`: información de los usuarios registrados.
+- `accounts`: información de las cuentas bancarias.
+- `movements`: historial de movimientos.
+- `operations`: registro de operaciones y referencias.
+
+También se utilizan índices para facilitar la consulta de determinados registros.
+
+### LocalStorage
+
+Se emplea para conservar información auxiliar que debe mantenerse disponible después de recargar la aplicación.
+
+### SessionStorage
+
+Se utiliza para gestionar información temporal relacionada con la sesión activa.
+
+**Consideración:** El almacenamiento se realiza en el navegador donde se ejecuta la aplicación. Por lo tanto, los datos no se sincronizan automáticamente entre diferentes dispositivos o navegadores.
+
+## 6. Estructura de directorios
+
+El proyecto está organizado de la siguiente manera:
 
 ```text
 BANCA_AURORA_ONLINE_DEMO/
 │
 ├── assets/
+│   │
 │   ├── css/
 │   │   └── styles.css
 │   │
@@ -76,6 +235,7 @@ BANCA_AURORA_ONLINE_DEMO/
 │       └── loader.js
 │
 ├── pages/
+│   │
 │   ├── banca/
 │   │   ├── administracion.html
 │   │   ├── colegiaturas.html
@@ -100,58 +260,116 @@ BANCA_AURORA_ONLINE_DEMO/
 └── index.html
 ```
 
-## 5. Instalación y ejecución
+### Descripción de los directorios
 
-Para ejecutar el proyecto en un entorno local, es necesario contar con un navegador web y un editor de código.
+**assets/**
+
+Contiene los recursos necesarios para la presentación y funcionamiento de la aplicación.
+
+- `css/styles.css`: contiene los estilos visuales y las reglas de adaptación de la interfaz.
+- `js/app.js`: contiene la lógica principal, validaciones, operaciones y administración de datos.
+- `js/loader.js`: se encarga de cargar dinámicamente las diferentes páginas HTML.
+
+**pages/**
+
+Contiene las vistas que conforman la aplicación.
+
+**pages/banca/**
+
+Agrupa las secciones correspondientes a las operaciones y herramientas disponibles dentro del entorno bancario.
+
+**index.html**
+
+Es el documento principal desde el cual se inicia y carga la aplicación.
+
+## 7. Instalación y ejecución
+
+Para ejecutar Banco Aurora en un entorno local, se requiere un navegador web moderno y un servidor local compatible con archivos HTML estáticos.
+
+### Requisitos
+
+- Windows, Linux o macOS.
+- Visual Studio Code u otro editor de código.
+- Google Chrome, Microsoft Edge o navegador compatible.
+- Extensión Live Server o un servidor web local equivalente.
+
+### Procedimiento de instalación
 
 1. Descargar el repositorio desde GitHub.
-2. Extraer los archivos del proyecto.
-3. Abrir la carpeta en Visual Studio Code.
-4. Instalar la extensión Live Server.
-5. Abrir el archivo `index.html`.
-6. Seleccionar la opción **Open with Live Server**.
+2. Extraer los archivos en una carpeta local.
+3. Abrir la carpeta del proyecto desde Visual Studio Code.
+4. Verificar que se mantenga la estructura original de directorios.
+5. Instalar la extensión Live Server si todavía no está disponible.
+6. Abrir el archivo `index.html`.
+7. Seleccionar la opción **Open with Live Server**.
+8. Acceder a la dirección local proporcionada por la extensión.
 
-Una vez iniciado el servidor local, la aplicación estará disponible desde el navegador.
+La aplicación utiliza solicitudes `fetch()` para cargar sus diferentes vistas HTML, por lo que debe ejecutarse mediante un servidor local y no directamente desde el sistema de archivos.
 
-## 6. Usuarios de demostración
+## 8. Credenciales de demostración
 
-El sistema incorpora usuarios de prueba para facilitar la revisión de sus funcionalidades.
+Para facilitar la evaluación del sistema, se incluyen dos usuarios iniciales que se generan automáticamente al inicializar la base de datos.
 
-| Tipo de acceso | Usuario | Contraseña |
+| Tipo de usuario | Nombre de usuario | Contraseña |
 |---|---|---|
-| Administrador | admin | 2026 |
-| Cliente | demo | Demo2026 |
+| Administrador | `admin` | `2026` |
+| Cliente | `demo` | `Demo2026` |
 
-Los usuarios y las cuentas de demostración se inicializan automáticamente cuando se ejecuta la aplicación por primera vez.
+**Recomendación:** Ingresar primero con el administrador para conocer las herramientas de gestión y posteriormente utilizar el usuario cliente para explorar las funcionalidades bancarias.
 
-## 7. Almacenamiento de información
+Las credenciales anteriores son exclusivamente para pruebas y demostraciones académicas.
 
-La aplicación utiliza mecanismos de almacenamiento del navegador para conservar la información generada durante su funcionamiento.
+## 9. Publicación del proyecto
 
-- **IndexedDB:** almacena los usuarios, las cuentas bancarias y los movimientos.
-- **LocalStorage:** conserva solicitudes, destinatarios y otros datos auxiliares.
-- **SessionStorage:** administra los datos relacionados con la sesión activa.
+La aplicación se encuentra preparada para su publicación mediante GitHub Pages, utilizando los archivos estáticos del repositorio.
 
-Esto permite utilizar las funcionalidades principales sin necesidad de implementar un servidor de base de datos externo.
+**Repositorio:** BANCA_AURORA_ONLINE_DEMO
 
-## 8. Consideraciones del sistema
+**Plataforma de alojamiento:** GitHub
 
-Banco Aurora es una aplicación desarrollada exclusivamente con fines académicos. Su funcionamiento representa una simulación de los servicios de una institución bancaria.
+**Servicio de publicación:** GitHub Pages
 
-Las operaciones realizadas no representan transacciones financieras reales. No existe conexión con entidades bancarias, plataformas de pago ni servicios financieros externos.
+Para acceder a la versión publicada, se debe utilizar la dirección configurada en la sección Pages del repositorio.
 
-Los datos utilizados durante las pruebas son ficticios y se almacenan en el navegador del usuario.
+## 10. Consideraciones y limitaciones
 
-## 9. Objetivo del proyecto
+Banco Aurora constituye una simulación de un entorno bancario y no representa una institución financiera real.
 
-Aplicar los conocimientos adquiridos durante el curso de Programación II mediante el desarrollo de una aplicación web que integre diferentes funcionalidades de un sistema bancario.
+Es importante considerar los siguientes aspectos:
 
-El desarrollo permitió trabajar con tecnologías de programación web, manipulación de datos, validaciones, almacenamiento local, control de acceso y diseño de interfaces.
+- No existe conexión con bancos comerciales.
+- Las transferencias y los pagos son operaciones simuladas.
+- Los préstamos no representan financiamiento real.
+- Las tarjetas no tienen validez para realizar compras.
+- Los datos utilizados son ficticios.
+- La información se almacena localmente en el navegador.
+- No existe un servidor centralizado para sincronizar la información entre usuarios.
+- El sistema está destinado a fines académicos y de demostración.
+
+Por motivos de seguridad, no deben introducirse contraseñas bancarias, números de tarjetas reales ni información financiera personal.
+
+## 11. Conclusión
+
+El desarrollo de Banco Aurora permitió integrar diferentes conocimientos relacionados con la programación y el diseño de aplicaciones web. Durante su elaboración se trabajó con la estructuración de documentos HTML, la creación de interfaces mediante CSS, la implementación de funcionalidades con JavaScript y la administración de información mediante almacenamiento local.
+
+Asimismo, la organización del proyecto en diferentes módulos permitió desarrollar una aplicación con funcionalidades diferenciadas para clientes y administradores.
+
+El resultado es una plataforma de demostración que reúne distintas operaciones bancarias en un mismo entorno y permite poner en práctica los conocimientos adquiridos durante el curso.
 
 ---
 
-**Desarrollado por:**  
-Diego Estuardo Zabala Toc
+## 12. Información del desarrollador
 
-**Proyecto Final – Programación II**  
-2026
+**Desarrollador:** Diego Estuardo Zabala Toc
+
+**Proyecto:** Banco Aurora – Sistema de Banca en Línea
+
+**Curso:** Programación II
+
+**Año:** 2026
+
+**Repositorio:** BANCA_AURORA_ONLINE_DEMO
+
+---
+
+*Banco Aurora | Proyecto académico de desarrollo web.*
